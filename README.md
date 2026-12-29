@@ -48,3 +48,7 @@ swift build -c release
 
 `Sources/LauncherCore` holds the logic with no UI, `Sources/Hop` is the app, and `Sources/Hop/Theme.swift` defines the
 themes. Lock Screen uses a private macOS function, so a future macOS update could break it.
+
+## License
+
+[MIT](LICENSE)
