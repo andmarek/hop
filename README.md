@@ -2,6 +2,8 @@
 
 A fast, keyboard-driven launcher and folder browser for macOS, written in Swift with no dependencies.
 
+reviving an old macbook and was upset at how slow the spotlight search was. didn't feel like getting raycast so spun up something minimal that is focused on my habits
+
 - Open apps by partial name or initials
 - Search file and folder names in your home folder, and browse folders
 - Pin folders, and float one above your other windows
